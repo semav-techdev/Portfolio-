@@ -34,7 +34,7 @@ export default function Hero() {
         };
     }, []);
     return (
-        <div className=' md:my-30 mx-5' id='hero'>
+        <div className=' md:my-30 mx-5 md:mx-24' id='hero'>
             <div className='block md:flex md:items-center md:justify-between border-b-2 md:py-20 gap-10 ' id='home'>
                 <div className='text-textColor text-center md:text-left mb-7 md:w-1/2'>
                     <div className='text-3xl my-11 md:text-6xl gradient md:mb-20 md:my-0 leading-relaxed '>
