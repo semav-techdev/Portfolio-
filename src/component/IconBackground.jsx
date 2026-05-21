@@ -66,55 +66,55 @@ export default function IconBackground() {
   const icons = [
     {
       icon: faReact,
-      size: 'text-6xl',
+      size: 'text-4xl md:text-6xl',
       ...POSITIONS.topLeft,
       label: 'React'
     },
     {
       icon: faCss3Alt,
-      size: 'text-7xl',
+      size: 'text-5xl md:text-7xl',
       ...POSITIONS.topMidRight,
       label: 'CSS3'
     },
     {
       icon: faHtml5,
-      size: 'text-5xl',
+      size: 'text-3xl md:text-5xl',
       ...POSITIONS.topCenter,
       label: 'HTML5'
     },
     {
       icon: faCode,
-      size: 'text-5xl',
+      size: 'text-3xl md:text-5xl',
       ...POSITIONS.leftCenter,
       label: 'Code'
     },
     {
       icon: faDatabase,
-      size: 'text-6xl',
+      size: 'text-4xl md:text-6xl',
       ...POSITIONS.bottomRight,
       label: 'Database'
     },
     {
       icon: faLaptopCode,
-      size: 'text-4xl',
+      size: 'text-2xl md:text-4xl',
       ...POSITIONS.bottomLeft,
       label: 'Development'
     },
     {
       icon: faPython,
-      size: 'text-7xl',
+      size: 'text-5xl md:text-7xl',
       ...POSITIONS.rightCenter,
       label: 'Python'
     },
     {
       icon: faCodeBranch,
-      size: 'text-6xl',
+      size: 'text-4xl md:text-6xl',
       ...POSITIONS.topMidLeft,
       label: 'Git'
     },
     {
       icon: faGithub,
-      size: 'text-6xl',
+      size: 'text-4xl md:text-6xl',
       ...POSITIONS.center,
       label: 'GitHub'
     }
