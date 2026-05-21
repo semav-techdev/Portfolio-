@@ -2,7 +2,7 @@ import {createRootRoute,createRoute,createRouter,Outlet} from '@tanstack/react-r
 import { motion } from 'framer-motion'
 
 import Navbar from '../component/Navbar'
-// import Footer from '../component/Footer'
+import IconBackground from '../component/IconBackground'
 
 import Hero from '../Pages/Hero'
 import About from '../Pages/About'
@@ -12,7 +12,7 @@ import contact from '../component/Footer'
 
 function RootLayout() {
   return (
-    <>
+    <><IconBackground />
       <Navbar />
       <div className="max-w-7xl mx-auto pt-24">
         <Outlet />
